@@ -1,6 +1,6 @@
 # Brain Games România
 
-Șase jocuri în limba română pentru Windows: Sudoku, Quiz, Integrame, Rebus, Spânzurătoarea și 5 Litere. Ai provocări noi în fiecare zi și un clasament comun, opțional.
+Șase jocuri în limba română pentru Windows: Sudoku, Quiz, Integrame, Rebus, Spânzurătoarea și 5 Litere. Ai provocări noi în fiecare zi și un clasament comun, opțional, din care îi poți provoca pe ceilalți la battle.
 
 ## Descarcă
 
@@ -10,7 +10,7 @@ Aplicația nu este semnată digital, deci Windows poate afișa un avertisment. A
 
 ## Date
 
-Progresul rămâne pe calculatorul tău. La pornire, aplicația caută versiuni noi pe GitHub. Doar dacă alegi să apari în Clasament se trimit prin Firebase numele ales, punctele și timpii de la provocările zilnice, seria de zile și un identificator anonim. Acestea sunt vizibile oricui; le poți șterge oricând din Setări.
+Progresul rămâne pe calculatorul tău. La pornire, aplicația caută versiuni noi pe GitHub. Doar dacă alegi să apari în Clasament se trimit prin Firebase numele ales, punctele și timpii de la provocările zilnice, seria de zile, numărul de victorii din Battle și un identificator anonim. Acestea sunt vizibile oricui; le poți șterge oricând din Setări. Detaliile unui battle (jocul, progresul și rezultatul) le văd doar participanții.
 
 ## Surse
 
